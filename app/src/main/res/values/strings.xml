@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">TikTok Auto Swipe</string>
+    <string name="accessibility_service_description">Automatically swipes up in TikTok after a configurable interval, and logs the device screen resolution at each swipe.</string>
+</resources>
